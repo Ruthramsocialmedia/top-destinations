@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Almora Tourism - The Cultural Heart of Kumaon</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      :root {
+        --primary: #86bf44;
+        --primary-dark: #6a9c36;
+        --secondary: #1d222b;
+        --accent: #ff6b35;
+        --light-bg: #f8f9fa;
+        --white: #ffffff;
+        --text-dark: #333333;
+        --text-light: #666666;
+        --border-radius: 16px;
+        --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        --shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.15);
+        --transition: all 0.3s ease;
+        --gradient: linear-gradient(
+          135deg,
+          var(--primary),
+          var(--primary-dark)
+        );
+      }
+
+      body {
+        background-color: var(--light-bg);
+        color: var(--text-dark);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(
+            rgba(29, 34, 43, 0.85),
+            rgba(29, 34, 43, 0.75)
+          ),
+          url("https://images.unsplash.com/photo-1548013146-72479768bada?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: var(--white);
+        padding: 120px 20px;
+        text-align: center;
+        border-radius: var(--border-radius);
+        margin-bottom: 50px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 10px;
+        background: var(--gradient);
+      }
+
+      .hero h1 {
+        font-size: 4rem;
+        margin-bottom: 20px;
+        font-weight: 800;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      .hero p {
+        font-size: 1.4rem;
+        max-width: 800px;
+        margin: 0 auto 40px;
+        opacity: 0.9;
+        font-weight: 300;
+      }
+
+      .cta-button {
+        display: inline-block;
+        background: var(--gradient);
+        color: var(--white);
+        padding: 15px 35px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: var(--transition);
+        box-shadow: 0 6px 15px rgba(134, 191, 68, 0.4);
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+      }
+
+      .cta-button::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0%;
+        height: 100%;
+        background: var(--accent);
+        transition: var(--transition);
+        z-index: -1;
+      }
+
+      .cta-button:hover::before {
+        width: 100%;
+      }
+
+      .cta-button:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(134, 191, 68, 0.5);
+      }
+
+      /* Quick Access Grid */
+      .quick-access {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        margin-bottom: 60px;
+      }
+
+      .access-card {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        padding: 35px 25px;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        cursor: pointer;
+        text-align: center;
+        border-top: 4px solid var(--primary);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .access-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 0;
+        background: var(--gradient);
+        transition: var(--transition);
+        z-index: 0;
+      }
+
+      .access-card:hover::before {
+        height: 100%;
+      }
+
+      .access-card:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--shadow-hover);
+        color: var(--white);
+      }
+
+      .access-card:hover i,
+      .access-card:hover h3,
+      .access-card:hover p {
+        color: var(--white);
+        position: relative;
+        z-index: 1;
+      }
+
+      .access-card i {
+        font-size: 2.8rem;
+        color: var(--primary);
+        margin-bottom: 20px;
+        display: block;
+        transition: var(--transition);
+      }
+
+      .access-card h3 {
+        color: var(--secondary);
+        margin-bottom: 15px;
+        font-size: 1.5rem;
+        transition: var(--transition);
+      }
+
+      .access-card p {
+        color: var(--text-light);
+        font-size: 1rem;
+        transition: var(--transition);
+      }
+
+      /* Content Sections */
+      .content-section {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        padding: 50px 40px;
+        margin-bottom: 50px;
+        box-shadow: var(--shadow);
+        position: relative;
+      }
+
+      .section-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 35px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid rgba(134, 191, 68, 0.2);
+      }
+
+      .section-icon {
+        background-color: rgba(134, 191, 68, 0.1);
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 25px;
+      }
+
+      .section-icon i {
+        font-size: 2rem;
+        color: var(--primary);
+      }
+
+      .section-header h2 {
+        color: var(--secondary);
+        font-size: 2.2rem;
+        font-weight: 700;
+      }
+
+      .content-section p {
+        margin-bottom: 20px;
+        color: var(--text-dark);
+        font-size: 1.1rem;
+      }
+
+      /* Destination Grid */
+      .destination-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+        gap: 30px;
+        margin-top: 35px;
+      }
+
+      .destination-card {
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        background-color: var(--white);
+        position: relative;
+      }
+
+      .destination-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .destination-img {
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+        transition: var(--transition);
+      }
+
+      .destination-card:hover .destination-img {
+        transform: scale(1.05);
+      }
+
+      .destination-info {
+        padding: 25px;
+      }
+
+      .destination-info h3 {
+        color: var(--secondary);
+        margin-bottom: 12px;
+        font-size: 1.4rem;
+      }
+
+      .destination-info p {
+        color: var(--text-light);
+        font-size: 1rem;
+        margin-bottom: 18px;
+      }
+
+      .destination-link {
+        color: var(--primary);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1rem;
+        display: inline-flex;
+        align-items: center;
+        transition: var(--transition);
+      }
+
+      .destination-link i {
+        margin-left: 8px;
+        transition: var(--transition);
+      }
+
+      .destination-link:hover {
+        color: var(--accent);
+      }
+
+      .destination-link:hover i {
+        transform: translateX(8px);
+      }
+
+      /* Weather Cards */
+      .weather-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        margin-top: 35px;
+      }
+
+      .weather-card {
+        background: linear-gradient(
+          135deg,
+          rgba(134, 191, 68, 0.1),
+          rgba(29, 34, 43, 0.05)
+        );
+        border-radius: var(--border-radius);
+        padding: 30px;
+        text-align: center;
+        border-left: 4px solid var(--primary);
+        transition: var(--transition);
+      }
+
+      .weather-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow);
+      }
+
+      .weather-card h4 {
+        color: var(--secondary);
+        margin-bottom: 18px;
+        font-size: 1.3rem;
+      }
+
+      .weather-card p {
+        margin-bottom: 10px;
+        color: var(--text-dark);
+      }
+
+      /* List Styles */
+      .item-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+        margin-top: 35px;
+      }
+
+      .list-item {
+        background-color: rgba(134, 191, 68, 0.05);
+        padding: 25px;
+        border-radius: var(--border-radius);
+        border-left: 4px solid var(--primary);
+        transition: var(--transition);
+      }
+
+      .list-item:hover {
+        background-color: rgba(134, 191, 68, 0.1);
+        transform: translateY(-5px);
+      }
+
+      .list-item h4 {
+        color: var(--secondary);
+        margin-bottom: 12px;
+        font-size: 1.2rem;
+      }
+
+      .list-item p {
+        color: var(--text-light);
+        font-size: 1rem;
+        margin-bottom: 0;
+      }
+
+      /* Activity Cards */
+      .activity-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 35px;
+      }
+
+      .activity-card {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        padding: 30px;
+        text-align: center;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        border-top: 4px solid var(--primary);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .activity-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 0;
+        background: var(--gradient);
+        transition: var(--transition);
+        z-index: 0;
+      }
+
+      .activity-card:hover::before {
+        height: 100%;
+      }
+
+      .activity-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .activity-card:hover i,
+      .activity-card:hover h4,
+      .activity-card:hover p {
+        color: var(--white);
+        position: relative;
+        z-index: 1;
+      }
+
+      .activity-card i {
+        font-size: 2.5rem;
+        color: var(--primary);
+        margin-bottom: 20px;
+        display: block;
+        transition: var(--transition);
+      }
+
+      .activity-card h4 {
+        color: var(--secondary);
+        margin-bottom: 15px;
+        font-size: 1.3rem;
+        transition: var(--transition);
+      }
+
+      .activity-card p {
+        color: var(--text-light);
+        font-size: 1rem;
+        margin-bottom: 0;
+        transition: var(--transition);
+      }
+
+      /* Audio Tour Section */
+      .audio-tour {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 35px;
+        align-items: center;
+      }
+
+      .audio-player {
+        flex: 1;
+        min-width: 300px;
+        background: var(--gradient);
+        border-radius: var(--border-radius);
+        padding: 30px;
+        color: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .audio-player h3 {
+        margin-bottom: 20px;
+        font-size: 1.5rem;
+      }
+
+      .audio-controls {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .audio-btn {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: var(--transition);
+      }
+
+      .audio-btn:hover {
+        background: rgba(255, 255, 255, 0.3);
+      }
+
+      .audio-progress {
+        flex: 1;
+        height: 6px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 3px;
+        overflow: hidden;
+      }
+
+      .audio-progress-bar {
+        height: 100%;
+        width: 30%;
+        background: var(--white);
+        border-radius: 3px;
+      }
+
+      .audio-info {
+        flex: 1;
+        min-width: 300px;
+      }
+
+      /* Attire Section */
+      .attire-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 25px;
+        margin-top: 35px;
+      }
+
+      .attire-card {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        padding: 25px;
+        text-align: center;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+      }
+
+      .attire-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .attire-card i {
+        font-size: 2.5rem;
+        color: var(--primary);
+        margin-bottom: 15px;
+        display: block;
+      }
+
+      .attire-card h4 {
+        color: var(--secondary);
+        margin-bottom: 10px;
+        font-size: 1.2rem;
+      }
+
+      .attire-card p {
+        color: var(--text-light);
+        font-size: 0.95rem;
+        margin-bottom: 0;
+      }
+
+      /* Tour Guide Section */
+      .guide-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 35px;
+      }
+
+      .guide-card {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+      }
+
+      .guide-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .guide-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .guide-info {
+        padding: 25px;
+      }
+
+      .guide-info h4 {
+        color: var(--secondary);
+        margin-bottom: 8px;
+        font-size: 1.3rem;
+      }
+
+      .guide-info p {
+        color: var(--text-light);
+        margin-bottom: 15px;
+        font-size: 1rem;
+      }
+
+      .guide-contact {
+        display: flex;
+        gap: 10px;
+      }
+
+      .guide-btn {
+        flex: 1;
+        padding: 10px;
+        border-radius: 5px;
+        text-align: center;
+        font-weight: 600;
+        cursor: pointer;
+        transition: var(--transition);
+      }
+
+      .guide-btn.primary {
+        background: var(--gradient);
+        color: var(--white);
+      }
+
+      .guide-btn.secondary {
+        background: rgba(134, 191, 68, 0.1);
+        color: var(--primary);
+      }
+
+      .guide-btn:hover {
+        transform: translateY(-3px);
+      }
+
+      /* Home Stay Section */
+      .homestay-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 35px;
+      }
+
+      .homestay-card {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+      }
+
+      .homestay-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .homestay-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .homestay-info {
+        padding: 25px;
+      }
+
+      .homestay-info h4 {
+        color: var(--secondary);
+        margin-bottom: 8px;
+        font-size: 1.3rem;
+      }
+
+      .homestay-info p {
+        color: var(--text-light);
+        margin-bottom: 15px;
+        font-size: 1rem;
+      }
+
+      .homestay-features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 15px;
+      }
+
+      .feature-tag {
+        background: rgba(134, 191, 68, 0.1);
+        color: var(--primary);
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 600;
+      }
+
+      .homestay-price {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .price {
+        font-weight: 700;
+        color: var(--primary);
+        font-size: 1.2rem;
+      }
+
+      .book-btn {
+        background: var(--gradient);
+        color: var(--white);
+        padding: 8px 20px;
+        border-radius: 5px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: var(--transition);
+      }
+
+      .book-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(134, 191, 68, 0.4);
+      }
+
+      /* Shopping Section */
+      .shopping-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+        margin-top: 35px;
+      }
+
+      .shopping-card {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        padding: 25px;
+        text-align: center;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        border-top: 4px solid var(--primary);
+      }
+
+      .shopping-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .shopping-card i {
+        font-size: 2.5rem;
+        color: var(--primary);
+        margin-bottom: 15px;
+        display: block;
+      }
+
+      .shopping-card h4 {
+        color: var(--secondary);
+        margin-bottom: 10px;
+        font-size: 1.2rem;
+      }
+
+      .shopping-card p {
+        color: var(--text-light);
+        font-size: 0.95rem;
+        margin-bottom: 0;
+      }
+
+      /* Festivals Section */
+      .festival-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 35px;
+      }
+
+      .festival-card {
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+      }
+
+      .festival-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .festival-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .festival-info {
+        padding: 25px;
+      }
+
+      .festival-info h4 {
+        color: var(--secondary);
+        margin-bottom: 8px;
+        font-size: 1.3rem;
+      }
+
+      .festival-date {
+        color: var(--primary);
+        font-weight: 600;
+        margin-bottom: 10px;
+        display: block;
+      }
+
+      .festival-info p {
+        color: var(--text-light);
+        margin-bottom: 0;
+        font-size: 1rem;
+      }
+
+      /* Map Section */
+      .map-container {
+        width: 100%;
+        height: 450px;
+        background: linear-gradient(
+          135deg,
+          rgba(134, 191, 68, 0.1),
+          rgba(29, 34, 43, 0.05)
+        );
+        border-radius: var(--border-radius);
+        margin-top: 35px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: var(--secondary);
+        font-weight: 600;
+        position: relative;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+      }
+
+      .map-container::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="none" stroke="%2386BF44" stroke-width="0.5" opacity="0.3"/></svg>');
+        background-size: 20px 20px;
+      }
+
+      .map-placeholder {
+        text-align: center;
+        z-index: 1;
+      }
+
+      .map-placeholder i {
+        font-size: 3.5rem;
+        color: var(--primary);
+        margin-bottom: 20px;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 992px) {
+        .hero h1 {
+          font-size: 3.2rem;
+        }
+
+        .hero p {
+          font-size: 1.2rem;
+        }
+
+        .section-header h2 {
+          font-size: 1.9rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .hero {
+          padding: 80px 20px;
+        }
+
+        .hero h1 {
+          font-size: 2.8rem;
+        }
+
+        .hero p {
+          font-size: 1.1rem;
+        }
+
+        .quick-access {
+          grid-template-columns: 1fr;
+        }
+
+        .content-section {
+          padding: 35px 25px;
+        }
+
+        .section-header {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .section-icon {
+          margin-right: 0;
+          margin-bottom: 20px;
+        }
+
+        .destination-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .audio-tour {
+          flex-direction: column;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .hero h1 {
+          font-size: 2.3rem;
+        }
+
+        .cta-button {
+          padding: 12px 30px;
+          font-size: 1rem;
+        }
+
+        .access-card {
+          padding: 30px 20px;
+        }
+
+        .content-section {
+          padding: 30px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Hero Section -->
+      <section class="hero">
+        <h1>Discover Almora</h1>
+        <p>
+          Experience the cultural heart of Kumaon, nestled in the Himalayas with
+          breathtaking views and rich heritage
+        </p>
+        <a href="#destinations" class="cta-button">Explore Destinations</a>
+      </section>
+
+      <!-- Quick Access Grid -->
+      <div class="quick-access">
+        <div class="access-card" onclick="scrollToSection('about')">
+          <i class="fas fa-mountain"></i>
+          <h3>About Almora</h3>
+          <p>
+            Learn about the history and culture of this beautiful hill station
+          </p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('reach')">
+          <i class="fas fa-route"></i>
+          <h3>How to Reach</h3>
+          <p>Find the best ways to travel to Almora</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('destinations')">
+          <i class="fas fa-map-marked-alt"></i>
+          <h3>Top Destinations</h3>
+          <p>Explore must-visit places in and around Almora</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('weather')">
+          <i class="fas fa-cloud-sun"></i>
+          <h3>Weather</h3>
+          <p>Check the climate and best time to visit</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('audio-tour')">
+          <i class="fas fa-headphones"></i>
+          <h3>Audio Tour</h3>
+          <p>Take a guided audio tour of Almora</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('attire')">
+          <i class="fas fa-tshirt"></i>
+          <h3>Required Attire</h3>
+          <p>Know what to wear during your visit</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('tour-guide')">
+          <i class="fas fa-user-friends"></i>
+          <h3>Tour Guide</h3>
+          <p>Find experienced local guides</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('homestay')">
+          <i class="fas fa-home"></i>
+          <h3>Home Stay</h3>
+          <p>Experience authentic Kumaoni hospitality</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('adventure')">
+          <i class="fas fa-hiking"></i>
+          <h3>Adventure Activities</h3>
+          <p>Thrilling experiences for adventure enthusiasts</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('cuisine')">
+          <i class="fas fa-utensils"></i>
+          <h3>Cuisine & Dining</h3>
+          <p>Discover local Kumaoni delicacies</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('shopping')">
+          <i class="fas fa-shopping-bag"></i>
+          <h3>Shopping & Souvenirs</h3>
+          <p>Find unique local products to take home</p>
+        </div>
+
+        <div class="access-card" onclick="scrollToSection('festivals')">
+          <i class="fas fa-music"></i>
+          <h3>Festivals & Events</h3>
+          <p>Experience Almora's vibrant cultural celebrations</p>
+        </div>
+      </div>
+
+      <!-- About Section -->
+      <section class="content-section" id="about">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-mountain"></i>
+          </div>
+          <h2>About Almora</h2>
+        </div>
+        <p>
+          Almora is a picturesque hill station in the Kumaon region of
+          Uttarakhand, India. Situated at an average elevation of 1,646 meters
+          (5,400 feet), it offers stunning views of the snow-capped Himalayas.
+        </p>
+        <p>
+          Founded in 1568 by King Kalyan Chand, Almora is known for its rich
+          cultural heritage, ancient temples, and traditional crafts. Unlike
+          other hill stations, Almora was developed under a planned process,
+          which is evident in its well-laid streets and markets.
+        </p>
+        <p>
+          The town is famous for its vibrant culture, delicious Kumaoni cuisine,
+          and handicrafts like woolen garments and copperware. Almora also
+          serves as a gateway to several popular trekking routes and wildlife
+          sanctuaries in the region.
+        </p>
+      </section>
+
+      <!-- How to Reach Section -->
+      <section class="content-section" id="reach">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-route"></i>
+          </div>
+          <h2>How to Reach Almora</h2>
+        </div>
+        <p>
+          <strong>By Air:</strong> The nearest airport is Pantnagar Airport
+          (PGH), approximately 125 km away. From there, you can hire a taxi or
+          take a bus to Almora.
+        </p>
+        <p>
+          <strong>By Train:</strong> The nearest railway station is Kathgodam
+          (KGM), about 90 km from Almora. Kathgodam is well-connected to major
+          cities like Delhi, Lucknow, and Kolkata.
+        </p>
+        <p>
+          <strong>By Road:</strong> Almora is well-connected by road to major
+          cities in Uttarakhand and neighboring states. Regular bus services are
+          available from Delhi, Dehradun, Haridwar, and other important towns.
+        </p>
+      </section>
+
+      <!-- Destinations Section -->
+      <section class="content-section" id="destinations">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-map-marked-alt"></i>
+          </div>
+          <h2>Top Destinations in Almora</h2>
+        </div>
+        <div class="destination-grid">
+          <div class="destination-card">
+            <img
+              src="https://images.unsplash.com/photo-1588666309990-d68f08e3d4a6?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Kasar Devi Temple"
+              class="destination-img"
+            />
+            <div class="destination-info">
+              <h3>Kasar Devi Temple</h3>
+              <p>
+                Ancient temple known for its spiritual energy and panoramic
+                views of the Himalayas.
+              </p>
+              <a href="#" class="destination-link"
+                >Learn More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="destination-card">
+            <img
+              src="https://images.unsplash.com/photo-1548013146-72479768bada?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Bright End Corner"
+              class="destination-img"
+            />
+            <div class="destination-info">
+              <h3>Bright End Corner</h3>
+              <p>
+                Famous viewpoint offering spectacular sunrise and sunset views
+                over the Himalayas.
+              </p>
+              <a href="#" class="destination-link"
+                >Learn More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="destination-card">
+            <img
+              src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Zero Point"
+              class="destination-img"
+            />
+            <div class="destination-info">
+              <h3>Zero Point</h3>
+              <p>
+                Highest point in the area with breathtaking 360-degree views of
+                the surrounding mountains.
+              </p>
+              <a href="#" class="destination-link"
+                >Learn More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Weather Section -->
+      <section class="content-section" id="weather">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-cloud-sun"></i>
+          </div>
+          <h2>Weather in Almora</h2>
+        </div>
+        <p>
+          Almora experiences a subtropical highland climate with pleasant
+          weather throughout most of the year.
+        </p>
+        <div class="weather-cards">
+          <div class="weather-card">
+            <h4>Summer (March-June)</h4>
+            <p><strong>Temperature:</strong> 15°C to 30°C</p>
+            <p>Pleasant weather, ideal for sightseeing</p>
+          </div>
+          <div class="weather-card">
+            <h4>Monsoon (July-September)</h4>
+            <p><strong>Temperature:</strong> 18°C to 25°C</p>
+            <p>Heavy rainfall, lush green landscapes</p>
+          </div>
+          <div class="weather-card">
+            <h4>Winter (October-February)</h4>
+            <p><strong>Temperature:</strong> 0°C to 15°C</p>
+            <p>Cold with occasional snowfall in higher areas</p>
+          </div>
+        </div>
+        <p>
+          <strong>Best Time to Visit:</strong> March to June and September to
+          November offer the most pleasant weather for exploring Almora and its
+          surroundings.
+        </p>
+      </section>
+
+      <!-- Audio Tour Section -->
+      <section class="content-section" id="audio-tour">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-headphones"></i>
+          </div>
+          <h2>Audio Tour</h2>
+        </div>
+        <p>
+          Experience Almora through our immersive audio tour. Listen to
+          fascinating stories, historical facts, and local legends as you
+          explore this beautiful hill station.
+        </p>
+        <div class="audio-tour">
+          <div class="audio-player">
+            <h3>Almora Cultural Walk</h3>
+            <p>Duration: 45 minutes | Language: English & Hindi</p>
+            <div class="audio-controls">
+              <div class="audio-btn">
+                <i class="fas fa-play"></i>
+              </div>
+              <div class="audio-progress">
+                <div class="audio-progress-bar"></div>
+              </div>
+              <div>12:30 / 45:00</div>
+            </div>
+          </div>
+          <div class="audio-info">
+            <h4>Tour Highlights</h4>
+            <ul>
+              <li>Explore ancient temples and their history</li>
+              <li>Learn about local traditions and customs</li>
+              <li>Discover hidden gems off the beaten path</li>
+              <li>Hear fascinating stories from local residents</li>
+            </ul>
+            <p>
+              Download our app for the complete audio tour experience with
+              interactive maps and additional content.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Required Attire Section -->
+      <section class="content-section" id="attire">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-tshirt"></i>
+          </div>
+          <h2>Required Attire</h2>
+        </div>
+        <p>
+          Almora's weather can vary significantly throughout the year, so it's
+          important to pack accordingly for a comfortable visit.
+        </p>
+        <div class="attire-grid">
+          <div class="attire-card">
+            <i class="fas fa-sun"></i>
+            <h4>Summer</h4>
+            <p>Light cotton clothes, sunglasses, hat, and sunscreen</p>
+          </div>
+          <div class="attire-card">
+            <i class="fas fa-cloud-rain"></i>
+            <h4>Monsoon</h4>
+            <p>
+              Waterproof jacket, umbrella, quick-dry clothes, and waterproof
+              footwear
+            </p>
+          </div>
+          <div class="attire-card">
+            <i class="fas fa-snowflake"></i>
+            <h4>Winter</h4>
+            <p>
+              Woolen clothes, thermal wear, heavy jacket, gloves, and warm cap
+            </p>
+          </div>
+          <div class="attire-card">
+            <i class="fas fa-hiking"></i>
+            <h4>Trekking</h4>
+            <p>
+              Comfortable hiking shoes, backpack, rain gear, and layered
+              clothing
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tour Guide Section -->
+      <section class="content-section" id="tour-guide">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-user-friends"></i>
+          </div>
+          <h2>Tour Guides</h2>
+        </div>
+        <p>
+          Enhance your Almora experience with our certified local guides who can
+          provide deep insights into the region's culture, history, and hidden
+          gems.
+        </p>
+        <div class="guide-cards">
+          <div class="guide-card">
+            <img
+              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Rajesh Kumar"
+              class="guide-img"
+            />
+            <div class="guide-info">
+              <h4>Rajesh Kumar</h4>
+              <p>
+                Specializes in cultural and historical tours. Fluent in English,
+                Hindi, and Kumaoni.
+              </p>
+              <div class="guide-contact">
+                <div class="guide-btn primary">Book Now</div>
+                <div class="guide-btn secondary">View Profile</div>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <img
+              src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Priya Sharma"
+              class="guide-img"
+            />
+            <div class="guide-info">
+              <h4>Priya Sharma</h4>
+              <p>
+                Expert in nature and wildlife tours. Knowledgeable about local
+                flora and fauna.
+              </p>
+              <div class="guide-contact">
+                <div class="guide-btn primary">Book Now</div>
+                <div class="guide-btn secondary">View Profile</div>
+              </div>
+            </div>
+          </div>
+          <div class="guide-card">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Amit Singh"
+              class="guide-img"
+            />
+            <div class="guide-info">
+              <h4>Amit Singh</h4>
+              <p>
+                Adventure guide specializing in trekking and outdoor activities.
+              </p>
+              <div class="guide-contact">
+                <div class="guide-btn primary">Book Now</div>
+                <div class="guide-btn secondary">View Profile</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Home Stay Section -->
+      <section class="content-section" id="homestay">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-home"></i>
+          </div>
+          <h2>Home Stay Experiences</h2>
+        </div>
+        <p>
+          Immerse yourself in authentic Kumaoni culture by staying with local
+          families. Experience traditional hospitality, home-cooked meals, and a
+          glimpse into the local way of life.
+        </p>
+        <div class="homestay-grid">
+          <div class="homestay-card">
+            <img
+              src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Mountain View Homestay"
+              class="homestay-img"
+            />
+            <div class="homestay-info">
+              <h4>Mountain View Homestay</h4>
+              <p>
+                Located in a quiet village with panoramic views of the
+                Himalayas.
+              </p>
+              <div class="homestay-features">
+                <span class="feature-tag">Traditional Meals</span>
+                <span class="feature-tag">Cultural Activities</span>
+                <span class="feature-tag">Garden</span>
+              </div>
+              <div class="homestay-price">
+                <div class="price">₹1,200/night</div>
+                <div class="book-btn">Book Now</div>
+              </div>
+            </div>
+          </div>
+          <div class="homestay-card">
+            <img
+              src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Kumaoni Heritage Stay"
+              class="homestay-img"
+            />
+            <div class="homestay-info">
+              <h4>Kumaoni Heritage Stay</h4>
+              <p>Experience traditional Kumaoni architecture and lifestyle.</p>
+              <div class="homestay-features">
+                <span class="feature-tag">Heritage Building</span>
+                <span class="feature-tag">Cooking Classes</span>
+                <span class="feature-tag">Village Walks</span>
+              </div>
+              <div class="homestay-price">
+                <div class="price">₹1,500/night</div>
+                <div class="book-btn">Book Now</div>
+              </div>
+            </div>
+          </div>
+          <div class="homestay-card">
+            <img
+              src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Forest Retreat Homestay"
+              class="homestay-img"
+            />
+            <div class="homestay-info">
+              <h4>Forest Retreat Homestay</h4>
+              <p>Nestled in a pine forest with access to nature trails.</p>
+              <div class="homestay-features">
+                <span class="feature-tag">Nature Walks</span>
+                <span class="feature-tag">Bonfire</span>
+                <span class="feature-tag">Organic Garden</span>
+              </div>
+              <div class="homestay-price">
+                <div class="price">₹1,800/night</div>
+                <div class="book-btn">Book Now</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Adventure Activities Section -->
+      <section class="content-section" id="adventure">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-hiking"></i>
+          </div>
+          <h2>Adventure Activities</h2>
+        </div>
+        <p>
+          For adventure enthusiasts, Almora offers numerous thrilling
+          activities:
+        </p>
+        <div class="activity-grid">
+          <div class="activity-card">
+            <i class="fas fa-mountain"></i>
+            <h4>Trekking</h4>
+            <p>Explore trails to Binsar, Jageshwar, and Pindari Glacier</p>
+          </div>
+          <div class="activity-card">
+            <i class="fas fa-mountain"></i>
+            <h4>Rock Climbing</h4>
+            <p>Challenge yourself on the rocky terrain around Kasar Devi</p>
+          </div>
+          <div class="activity-card">
+            <i class="fas fa-binoculars"></i>
+            <h4>Bird Watching</h4>
+            <p>Spot Himalayan birds in Binsar Wildlife Sanctuary</p>
+          </div>
+          <div class="activity-card">
+            <i class="fas fa-bicycle"></i>
+            <h4>Mountain Biking</h4>
+            <p>Ride through scenic trails in and around Almora</p>
+          </div>
+          <div class="activity-card">
+            <i class="fas fa-campground"></i>
+            <h4>Camping</h4>
+            <p>Spend nights under the stars at designated camping sites</p>
+          </div>
+          <div class="activity-card">
+            <i class="fas fa-home"></i>
+            <h4>Village Tours</h4>
+            <p>Explore traditional Kumaoni villages and their lifestyle</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cuisine Section -->
+      <section class="content-section" id="cuisine">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-utensils"></i>
+          </div>
+          <h2>Cuisine & Dining</h2>
+        </div>
+        <p>
+          Almora offers a delightful culinary experience with traditional
+          Kumaoni cuisine and other Indian delicacies.
+        </p>
+        <div class="item-list">
+          <div class="list-item">
+            <h4>Bhatt Ki Churkani</h4>
+            <p>Black soybean curry served with rice</p>
+          </div>
+          <div class="list-item">
+            <h4>Aloo Ke Gutke</h4>
+            <p>Spicy roasted potatoes with local spices</p>
+          </div>
+          <div class="list-item">
+            <h4>Kafuli</h4>
+            <p>Spinach and fenugreek leaf curry</p>
+          </div>
+          <div class="list-item">
+            <h4>Bal Mithai</h4>
+            <p>Local brown chocolate-like fudge</p>
+          </div>
+          <div class="list-item">
+            <h4>Singodi</h4>
+            <p>Sweet made from khoya and coconut</p>
+          </div>
+          <div class="list-item">
+            <h4>Ras</h4>
+            <p>Sweet dish made from jaggery and milk</p>
+          </div>
+        </div>
+        <p>
+          Popular dining spots include traditional dhabas, local restaurants,
+          and cafes offering both Kumaoni specialties and multi-cuisine options.
+        </p>
+      </section>
+
+      <!-- Shopping Section -->
+      <section class="content-section" id="shopping">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-shopping-bag"></i>
+          </div>
+          <h2>Shopping & Souvenirs</h2>
+        </div>
+        <p>
+          Take home a piece of Almora with these unique local products and
+          handicrafts.
+        </p>
+        <div class="shopping-grid">
+          <div class="shopping-card">
+            <i class="fas fa-tshirt"></i>
+            <h4>Woolen Garments</h4>
+            <p>Handwoven shawls, sweaters, and caps made from local wool</p>
+          </div>
+          <div class="shopping-card">
+            <i class="fas fa-ring"></i>
+            <h4>Copperware</h4>
+            <p>Traditional copper utensils and decorative items</p>
+          </div>
+          <div class="shopping-card">
+            <i class="fas fa-cannabis"></i>
+            <h4>Herbal Products</h4>
+            <p>Natural herbs, oils, and traditional medicines</p>
+          </div>
+          <div class="shopping-card">
+            <i class="fas fa-cookie"></i>
+            <h4>Local Sweets</h4>
+            <p>Bal mithai, singodi, and other traditional sweets</p>
+          </div>
+          <div class="shopping-card">
+            <i class="fas fa-gem"></i>
+            <h4>Handicrafts</h4>
+            <p>Wooden carvings, candles, and other artisan products</p>
+          </div>
+          <div class="shopping-card">
+            <i class="fas fa-wine-bottle"></i>
+            <h4>Pickles & Jams</h4>
+            <p>Homemade pickles, jams, and preserves</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Festivals Section -->
+      <section class="content-section" id="festivals">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-music"></i>
+          </div>
+          <h2>Festivals & Cultural Events</h2>
+        </div>
+        <p>
+          Almora comes alive with vibrant festivals and cultural events
+          throughout the year, showcasing the rich traditions of Kumaon.
+        </p>
+        <div class="festival-grid">
+          <div class="festival-card">
+            <img
+              src="https://images.unsplash.com/photo-1603383928972-0d6b0c2c1e6d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Uttarayani Mela"
+              class="festival-img"
+            />
+            <div class="festival-info">
+              <h4>Uttarayani Mela</h4>
+              <span class="festival-date">January</span>
+              <p>
+                Traditional fair celebrating the winter solstice with cultural
+                performances and local markets
+              </p>
+            </div>
+          </div>
+          <div class="festival-card">
+            <img
+              src="https://images.unsplash.com/photo-1518638150340-f706e86654de?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Nanda Devi Fair"
+              class="festival-img"
+            />
+            <div class="festival-info">
+              <h4>Nanda Devi Fair</h4>
+              <span class="festival-date">September</span>
+              <p>
+                Religious festival dedicated to Goddess Nanda Devi with
+                processions and rituals
+              </p>
+            </div>
+          </div>
+          <div class="festival-card">
+            <img
+              src="https://images.unsplash.com/photo-1531058020387-3be344556be6?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+              alt="Harela Festival"
+              class="festival-img"
+            />
+            <div class="festival-info">
+              <h4>Harela Festival</h4>
+              <span class="festival-date">July</span>
+              <p>
+                Agricultural festival marking the beginning of the monsoon
+                sowing season
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Directions Section -->
+      <section class="content-section" id="directions">
+        <div class="section-header">
+          <div class="section-icon">
+            <i class="fas fa-map"></i>
+          </div>
+          <h2>Directions to Almora</h2>
+        </div>
+        <p>
+          Almora is well-connected by road from major cities in North India.
+          Here are the common routes:
+        </p>
+        <p>
+          <strong>From Delhi:</strong> Take NH9 to Haldwani, then proceed to
+          Almora via Bhimtal and Bhowali. The journey takes approximately 8-9
+          hours by road.
+        </p>
+        <p>
+          <strong>From Dehradun:</strong> Travel via Rishikesh, Srinagar,
+          Rudraprayag, Karnaprayag, and Gairsain to reach Almora.
+        </p>
+        <p>
+          <strong>From Nainital:</strong> Almora is about 65 km from Nainital,
+          accessible via a scenic mountain road.
+        </p>
+        <div class="map-container">
+          <div class="map-placeholder">
+            <i class="fas fa-map-marked-alt"></i>
+            <p>Interactive Map Would Appear Here</p>
+            <p>GPS: 29.5892° N, 79.6467° E</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      function scrollToSection(sectionId) {
+        document.getElementById(sectionId).scrollIntoView({
+          behavior: "smooth",
+        });
+      }
+    </script>
+  </body>
+</html>
